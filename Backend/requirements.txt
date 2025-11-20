@@ -1,0 +1,6 @@
+fastapi
+sqlalchemy
+python-dotenv
+clerk-sdk-python
+openai
+uvicorn
